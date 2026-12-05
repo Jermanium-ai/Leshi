@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dce8ef">
+<title>A Little Love — Para Mi Amor</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<audio id="music" loop preload="none"></audio>
+<main>
+<section id="picker" class="scene velvet">
+<div class="album">
+<div class="album-art"><div class="sleeve"><span>Para mi amor</span><img src="assets/flowers/fav1.png" alt="Watercolor blue hydrangea"><i>with love...</i></div></div>
+<div class="album-info"><small>♫ &nbsp; PRIVATE PLAYLIST</small><h1>Pick a canción,<br><em>mi cielo.</em></h1><p>You pick the song. I’ll bring the flowers.</p></div>
+<div class="tracks" aria-label="Choose a song"></div>
+<small id="error" role="status"></small>
+</div>
+</section>
+<section id="gift" class="scene velvet center" hidden>
+<div><h2 tabindex="-1">Para ti, <em>bonita.</em></h2>
+<button class="unwrap" aria-label="Open your gift"><img src="assets/giftbox/1.png" alt=""><span>Tap to unwrap</span></button></div>
+</section>
+<div id="story" hidden>
+<section class="scene hero center"><img class="couple" src="assets/Hero/us.png" alt="Watercolor illustration of us beneath an umbrella"><div class="blooms" aria-hidden="true"></div><a href="#letter" class="scroll">A note for you ↓</a></section>
+<section id="letter" class="letter-wrap"><article class="letter reveal"><img class="ribbon" src="assets/scrapbook/ribbon.png" alt=""><h2>Mi cielo,</h2>
+<p>Remember when you said we could make a little home in a van and wake up to a different sunrise every morning? I was smiling because I’d dreamed of that too. You just said it first.</p>
+<p>Until we get that sunrise, I’m happy I get to end my days praying with you. And today, I wanted to give you flowers. Light blue ones, of course. 🩵</p>
+<p class="signature">Tu caballero</p></article>
+<button id="surprise" aria-expanded="false" aria-controls="gallery"><img src="assets/flowers/fav2.png" alt="">One more surprise <b>↓</b></button></section>
+<section id="gallery" aria-label="Our photographs" hidden></section>
+</div>
+<section class="scene center finale" id="finale" hidden>
+<div class="final-hearts" aria-hidden="true">
+<img src="assets/scrapbook/hearts.png" alt="">
+<img src="assets/scrapbook/doodle_heart.png" alt="">
+<img src="assets/scrapbook/heart.png" alt="">
+<img src="assets/scrapbook/hearts.png" alt="">
+<img src="assets/scrapbook/doodle_heart.png" alt="">
+<img src="assets/scrapbook/heart.png" alt="">
+</div>
+<div class="closing-note"><h2 tabindex="-1">A little love<br><em>para mi amor.</em></h2>
+<img class="closing-picture" src="assets/Hero/lastpart.png" alt="An illustration for you">
+</div></section>
+</main>
+<button id="sound" hidden aria-label="Pause music">Ⅱ</button>
+</body></html>
+
